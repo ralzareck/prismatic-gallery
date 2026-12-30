@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "macragge-blue",
+    "name": "Macragge Blue",
+    "brand": "Warhammer Colour",
+    "range": "Base",
+    "type": "opaque",
+    "colorHex": "#1F3D7B",
+    "barcode": [
+      "5011921196203"
+    ]
+  },
+  {
+    "slug": "mephiston-red",
+    "name": "Mephiston Red",
+    "brand": "Warhammer Colour",
+    "range": "Base",
+    "type": "opaque",
+    "colorHex": "#8E020F",
+    "barcode": [
+      "5011921196159"
+    ]
+  },
+  {
+    "slug": "runefang-steel",
+    "name": "Runefang Steel",
+    "brand": "Warhammer Colour",
+    "range": "Layer",
+    "type": "opaque",
+    "colorHex": "#9BA3A6",
+    "metallic": true,
+    "barcode": [
+      "5011921197675"
+    ]
+  },
+  {
+    "slug": "nuln-oil",
+    "name": "Nuln Oil",
+    "brand": "Warhammer Colour",
+    "range": "Shade",
+    "type": "wash",
+    "colorHex": "#B3AFAE",
+    "barcode": [
+      "5011921278695"
+    ]
+  }
+]
